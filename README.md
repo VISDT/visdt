@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>V</b>itória <b>I</b>n <b>S</b>oftware <b>D</b>evelopment <b>T</b>ech
+  <img src="GALENO.png" width="800" alt="GALENO" />
 </p>
 
 ---

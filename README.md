@@ -15,6 +15,3 @@
 
 ### 🛠️ Tech Stack
 <img src="https://skillicons.dev/icons?i=html,css,python,vscode,git,github" />
-
-### 📊 My Stats
-<img src="https://github-readme-stats.vercel.app/api?username=VISDT&show_icons=true&theme=dark" />

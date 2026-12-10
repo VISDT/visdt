@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="GALENO.jpg" width="300" />
+  <img width="983" height="664" alt="image" src="https://github.com/user-attachments/assets/4f5cdefe-db84-40ff-9d25-8920d1876111" />
+
 </p>
 
 <p align="center">

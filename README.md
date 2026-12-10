@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="visdt.png.jpeg' width="600" alt="VISDT" />
+  <img src="visdt.png.jpeg' width="800" alt="VISDT" />
 </p>
 
 <p align="center">

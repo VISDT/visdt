@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="GALENO.png" width="300" />
+  <img src="GALENO.jpg" width="300" />
 </p>
 
 <p align="center">

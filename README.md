@@ -17,4 +17,5 @@
 <img src="https://skillicons.dev/icons?i=html,css,python,vscode,git,github" />
 
 ### 🐍 Snake
-<img src="https://raw.githubusercontent.com/VISDT/visdt/output/github-contribution-grid-snake.svg" />
+
+<img src="https://raw.githubusercontent.com/VISDT/VISDT/output/github-contribution-grid-snake.svg" />
